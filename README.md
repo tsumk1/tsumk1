@@ -3,9 +3,9 @@
 <p align="center">
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=tsumk1&theme=ocean-dark&border_radius=5" alt="GitHub Streak" /></a>
 
-
+<br/>
 
   
-![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tsumk1&theme=tokyonight)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tsumk1&theme=tokyonight" alt="Top Langs" />
 
 </p>
