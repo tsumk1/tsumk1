@@ -6,5 +6,5 @@
 <br/>
 
   
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres,git,github,linux,vscode&theme=dark" alt="My Skills" />
+<img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres,github,linux,vscode&theme=dark" alt="My Skills" />
 </p>
