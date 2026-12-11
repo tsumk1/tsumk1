@@ -4,4 +4,4 @@
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=tsumk1&theme=ocean-dark&border_radius=5" alt="GitHub Streak" /></a>
 </p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ВАШ_НІКНЕЙМ&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tsumk1&layout=compact)
