@@ -6,6 +6,5 @@
 <br/>
 
   
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tsumk1&theme=tokyonight" alt="Top Langs" />
-
+<img src="https://skillicons.dev/icons?i=python,cpp,mysql,postgres,git,github,linux,vscode&theme=dark" alt="My Skills" />
 </p>
